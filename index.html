@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sobre mim — Gabriel Cavalieri</title>
+  <meta name="description" content="Sobre Gabriel Cavalieri — fotógrafo, piloto de drone e estudante de ADS." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Cabeçalho com menu de navegação (presente em todas as páginas) -->
+  <header class="topbar">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">GC</span>
+      <span class="brand-text">Gabriel Cavalieri</span>
+    </a>
+    <button id="menuToggle" class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="mainNav" class="nav">
+      <a href="index.html" class="active">Sobre mim</a>
+      <a href="formacao.html">Formação</a>
+      <a href="portfolio.html">Portfólio</a>
+      <a href="contato.html">Contato</a>
+      <button id="themeToggle" class="theme-toggle" aria-label="Alternar tema">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">// Sobre mim</p>
+          <h1>
+            Olá, sou <span class="gradient-text">Gabriel Cavalieri</span><br />
+            fotógrafo & piloto de drone.
+          </h1>
+          <p class="lead">
+            Capturo shows, cenas urbanas e corridas radicais — do drift ao alto dos céus.
+            Também ajudo novos fotógrafos a precificarem seus trabalhos com a minha calculadora online.
+          </p>
+          <p class="lead">
+            Atualmente curso <strong>Análise e Desenvolvimento de Sistemas na Uninter</strong> e me
+            interesso por automatizar projetos que conectam tecnologia e fotografia.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="portfolio.html">Ver meus projetos</a>
+            <a class="btn btn-ghost" href="contato.html">Entrar em contato</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orb orb-1"></div>
+          <div class="orb orb-2"></div>
+          <div class="orb orb-3"></div>
+          <div class="card-glass">
+            <strong>🎯 Hobbies & interesses</strong>
+            <ul>
+              <li>🎤 Shows ao vivo</li>
+              <li>🏙️ Fotografia urbana</li>
+              <li>🏎️ Drift e corridas radicais</li>
+              <li>🚁 Filmagens aéreas com drone</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Gabriel Rodrigues Cavalieri Valle Costa — Construído com HTML, CSS e JavaScript puro.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

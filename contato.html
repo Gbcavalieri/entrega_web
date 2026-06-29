@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contato — Gabriel Cavalieri</title>
+  <meta name="description" content="Entre em contato com Gabriel Cavalieri para fotografia, drone ou projetos web." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">GC</span>
+      <span class="brand-text">Gabriel Cavalieri</span>
+    </a>
+    <button id="menuToggle" class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="mainNav" class="nav">
+      <a href="index.html">Sobre mim</a>
+      <a href="formacao.html">Formação</a>
+      <a href="portfolio.html">Portfólio</a>
+      <a href="contato.html" class="active">Contato</a>
+      <button id="themeToggle" class="theme-toggle" aria-label="Alternar tema">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section">
+      <h2><span class="num">03.</span> Contato</h2>
+      <p class="section-lead">Vamos trabalhar juntos? Preencha o formulário abaixo.</p>
+
+      <form id="contactForm" class="form" novalidate>
+        <div class="field">
+          <label for="nome">Nome</label>
+          <input id="nome" name="nome" type="text" placeholder="Seu nome completo" />
+          <small class="error" data-error-for="nome"></small>
+        </div>
+        <div class="field">
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" placeholder="voce@exemplo.com" />
+          <small class="error" data-error-for="email"></small>
+        </div>
+        <div class="field">
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" rows="5" placeholder="Como posso ajudar?"></textarea>
+          <small class="error" data-error-for="mensagem"></small>
+        </div>
+        <button type="submit" class="btn btn-primary">Enviar mensagem</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Gabriel Rodrigues Cavalieri Valle Costa — Construído com HTML, CSS e JavaScript puro.</p>
+  </footer>
+
+  <div id="modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-content">
+      <h3>✅ Mensagem enviada com sucesso!</h3>
+      <p>Obrigado pelo contato. Em breve retornarei seu e-mail.</p>
+      <button id="modalClose" class="btn btn-primary">Fechar</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
